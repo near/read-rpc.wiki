@@ -37,6 +37,12 @@ Recognizing the importance of comprehensive guidance for our user community, we 
 
 We are enthusiastic about the journey ahead and look forward to expanding and refining ReadRPC in response to the needs and feedback of our community.
 
+#### Known issues
+
+Please look for issues with labels [beta](/issues?q=is%3Aissue+is%3Aopen+label%3Abeta_) and/or [data mismatch](https://github.com/near/read-rpc/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+mismatch%22) to track the known issues we're handling.
+
+Don't hesitate to [fire issues](/issues/new) if you notice something
+
 ## Future Plans for ReadRPC
 
 As we look ahead, there are exciting enhancements and modifications in the pipeline for the ReadRPC project:
