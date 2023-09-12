@@ -14,6 +14,17 @@ As the project unfolded, we identified an opportunity to extend its benefits bey
 
 An unexpected advantage emerged during our development phase: the capability of ReadRPC to house archival data. This meant that the entire historical data could be stored within ReadRPC using significantly less storage space, further emphasizing the system's cost and space efficiency.
 
+## Clarification on ReadRPC versus Archival RPC
+
+While ReadRPC has been developed to offer a streamlined approach to reading data, it is important to understand that it is __not intended as a direct replacement for Archival RPC__. There are distinct differences and inherent limitations that users should be aware of:
+
+* __Proofs__: ReadRPC does not provide proofs, which may be essential for some applications.
+* __Method Implementation__: Not all methods present in Archival RPC are implemented in ReadRPC. Some of these methods might never see an implementation in the future.
+* __Data Reading Focus__: The core competency of ReadRPC is centered on reading data, and it is optimized for this primary function.
+* __Lag in Data Update__: Built atop the [NEAR Lake Framework](https://github.com/near/near-lake-framework-rs), ReadRPC's final block typically _lags behind the network by approximately 3 blocks_. We are aware of this lag and are exploring avenues to improve this aspect in the future.
+
+If any of these limitations are critical for your specific use-case, we highly encourage you to communicate your concerns. Please [open an issue](issues/) detailing your requirements so we can gain insight into its impact on the community. Your feedback helps us understand the needs better and prioritize our development initiatives effectively.
+
 ## More technical details
 
 * [Design](wiki/Design) page with a diagram of the architecture
