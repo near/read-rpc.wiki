@@ -31,7 +31,7 @@ An indexer processes the `StateChanges` and writes to the database in a specific
 
 This indexer watches for `StateChanges` in each block and stores the data in different tables related to the specific change type in the database.
 
-See the page [Database Design]
+See the page [Database Design](wiki/Database-Design)
 
 ## `tx-indexer` component
 
@@ -47,7 +47,7 @@ Once the last execution outcome is observed and the `TransactionDetails` structu
 
 While collecting entities, every _Receipt_ is also stored in the database on the fly.
 
-For more details, see the page [Database Design]
+For more details, see the page [Database Design](wiki/Database-Design)
 
 ## `database` component
 
