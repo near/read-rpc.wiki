@@ -23,4 +23,4 @@ An unexpected advantage emerged during our development phase: the capability of 
   * [`tx-indexer`](wiki/Components#tx-indexer-component)
   * [`database`](wiki/Components#database-component)
   * [`readnode-primitives`](wiki/Components#readnode-primitives-component)
-* Database Design
+* [Database Design](wiki/Database-Design)
