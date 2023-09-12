@@ -18,9 +18,9 @@ An unexpected advantage emerged during our development phase: the capability of 
 
 * [Design](wiki/Design) page with a diagram of the architecture
 * [Components](wiki/Components) page describing each piece of the ReadRPC node
-  * `rpc-server`
-  * `state-indexer`
-  * `tx-indexer`
-  * `database`
-  * `readnode-primitives`
+  * [`rpc-server`](wiki/Components#rpc-server-component)
+  * [`state-indexer`](wiki/Components#state-indexer-component)
+  * [`tx-indexer`](wiki/Components#tx-indexer-component)
+  * [`database`](wiki/Components#database-component)
+  * [`readnode-primitives`](wiki/Components#readnode-primitives-component)
 * Database Design
