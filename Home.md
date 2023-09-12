@@ -1,10 +1,10 @@
 # ReadRPC
 
-ReadRPC is an API server designed to integrate seamlessly with NEAR-RPC. ReadRPC is a departure from the conventional use of the [`nearcore`](https://github.com/near/nearcore) node. By sidestepping the traditional dependence on the `nearcore` node, ReadRPC harnesses the ability to scale easily, leveraging a centralized system's efficiencies.
+ReadRPC is an API server designed to integrate seamlessly with NEAR-RPC. ReadRPC is a departure from the conventional use of the [`nearcore`](https://github.com/near/nearcore) node. By sidestepping the traditional dependence on the `nearcore` node, ReadRPC harnesses the ability to scale easily, leveraging efficiencies offered by a dedicated database system.
 
 The journey begins with the NEAR Lake indexing solution, which directly captures and funnels the data into a unified database. From there, the ReadRPC server functions like a typical web 2.0 API server, delivering the data with exceptional speed and efficiency.
 
-Merging the robustness of blockchain technology with the agility of a centralized framework, ReadRPC offers a cutting-edge solution for optimized data access. 
+Merging the robustness of blockchain technology with the agility of a dedicated database framework, ReadRPC offers a cutting-edge solution for optimized data access. 
 
 ## Rationale Behind ReadRPC
 
@@ -16,21 +16,21 @@ An unexpected advantage emerged during our development phase: the capability of 
 
 ## Clarification on ReadRPC versus Archival RPC
 
-While ReadRPC has been developed to offer a streamlined approach to reading data, it is important to understand that it is __not intended as a direct replacement for Archival RPC__. There are distinct differences and inherent limitations that users should be aware of:
+While ReadRPC has been developed to offer a streamlined approach to reading data, it is important to understand that for the moment it is __not intended as a direct replacement for Archival RPC__. There are distinct differences and inherent limitations that users should be aware of:
 
-* __Proofs__: ReadRPC does not provide proofs, which may be essential for some applications.
-* __Method Implementation__: Not all methods present in Archival RPC are implemented in ReadRPC. Some of these methods might never see an implementation in the future.
+* __Proofs__: ReadRPC does not currently provide proofs, which may be essential for some applications.
+* __Method Implementation__: Not all methods present in Archival RPC are currently implemented in ReadRPC. Some of these methods might never see an implementation in the future.
 * __Data Reading Focus__: The core competency of ReadRPC is centered on reading data, and it is optimized for this primary function.
 * __Lag in Data Update__: Built atop the [NEAR Lake Framework](https://github.com/near/near-lake-framework-rs), ReadRPC's final block typically _lags behind the network by approximately 3 blocks_. We are aware of this lag and are exploring avenues to improve this aspect in the future.
 
-If any of these limitations are critical for your specific use-case, we highly encourage you to communicate your concerns. Please [open an issue](issues/) detailing your requirements so we can gain insight into its impact on the community. Your feedback helps us understand the needs better and prioritize our development initiatives effectively.
+If any of these limitations are critical for your specific use-case, we highly encourage you to share back your concerns. Please [open an issue](issues/) detailing your requirements so we can gain insight into its impact on the community. Your feedback helps us understand the needs better and prioritize our development initiatives effectively.
 
 ## Current State of ReadRPC
 
 Currently, the ReadRPC project operates __as a service in beta mode__. Our primary objective during this phase is to rigorously test its capabilities, monitor its performance, and gather valuable feedback to refine and enhance its functionalities.
 
 ### Future Provisions for Distribution: 
-In our commitment to making the ReadRPC platform more accessible and user-friendly, we have plans to publish database snapshots regularly. This approach will enable users to initialize and run their own ReadRPC node rapidly, eliminating the need to start from scratch and ensuring a smoother, quicker setup process.
+In our commitment to making the ReadRPC platform more accessible and user-friendly, we have plans to publish database snapshots regularly in the future. This approach will enable users to initialize and run their own ReadRPC node rapidly, eliminating the need to start from scratch and ensuring a smoother, quicker setup process.
 
 ### Documentation Efforts: 
 Recognizing the importance of comprehensive guidance for our user community, we are actively working on drafting detailed documentation tailored for ReadRPC node operators. This documentation will serve as an invaluable resource, providing step-by-step instructions, best practices, and troubleshooting guidelines to ensure optimal operation and maintenance of ReadRPC nodes.
