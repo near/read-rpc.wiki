@@ -25,6 +25,30 @@ While ReadRPC has been developed to offer a streamlined approach to reading data
 
 If any of these limitations are critical for your specific use-case, we highly encourage you to communicate your concerns. Please [open an issue](issues/) detailing your requirements so we can gain insight into its impact on the community. Your feedback helps us understand the needs better and prioritize our development initiatives effectively.
 
+## Current State of ReadRPC
+
+Currently, the ReadRPC project operates __as a service in beta mode__. Our primary objective during this phase is to rigorously test its capabilities, monitor its performance, and gather valuable feedback to refine and enhance its functionalities.
+
+### Future Provisions for Distribution: 
+In our commitment to making the ReadRPC platform more accessible and user-friendly, we have plans to publish database snapshots regularly. This approach will enable users to initialize and run their own ReadRPC node rapidly, eliminating the need to start from scratch and ensuring a smoother, quicker setup process.
+
+### Documentation Efforts: 
+Recognizing the importance of comprehensive guidance for our user community, we are actively working on drafting detailed documentation tailored for ReadRPC node operators. This documentation will serve as an invaluable resource, providing step-by-step instructions, best practices, and troubleshooting guidelines to ensure optimal operation and maintenance of ReadRPC nodes.
+
+We are enthusiastic about the journey ahead and look forward to expanding and refining ReadRPC in response to the needs and feedback of our community.
+
+## Future Plans for ReadRPC
+
+As we look ahead, there are exciting enhancements and modifications in the pipeline for the ReadRPC project:
+
+### Database-Agnosticism:
+One of the primary advancements we're targeting is refactoring the project to be database-agnostic. By doing so, we aim to make ReadRPC adaptable and compatible with various database systems, broadening its applicability and flexibility for diverse use cases.
+
+### Selective Data Retention: 
+In our quest to optimize performance and reduce storage demands, we are working on a feature allowing instances to carry only specific account or contract-related data. This tailored approach will make each instance more efficient and significantly decrease the database size, leading to better scalability and reduced operational costs.
+
+By implementing these enhancements, we are confident that ReadRPC will continue to evolve, offering even more value to its users while staying true to its core principles of efficiency and adaptability.
+
 ## More technical details
 
 * [Design](wiki/Design) page with a diagram of the architecture
