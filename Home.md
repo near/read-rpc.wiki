@@ -6,6 +6,24 @@ The journey begins with the NEAR Lake indexing solution, which directly captures
 
 Merging the robustness of blockchain technology with the agility of a dedicated database framework, ReadRPC offers a cutting-edge solution for optimized data access. 
 
+
+The API of the ReadRPC is the same as NEAR RPC API. You can query like you used to, just replace the URL, like in the example (using cURL):
+
+```
+curl -X POST https://beta.rpc.testnet.near.org \
+     -H "Content-Type: application/json" \
+     -d '{
+         "jsonrpc": "2.0",
+         "id": "dontcare",
+         "method": "block",
+         "params": {
+           "finality": "final"
+         }
+     }'
+```
+
+See [NEAR RPC API Docs](https://docs.near.org/api/rpc/introduction) for the reference.
+
 ## Rationale Behind ReadRPC
 
 Our primary motivation behind the ReadRPC project was to find an efficient alternative to running numerous `nearcore` nodes for RPC service, given their high costs and required maintenance.
